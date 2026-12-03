@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T08:42:33+09:00",
-  "anchor_date": "2026-12-02",
-  "target_date": "2026-12-03",
+  "generated_at": "2026-12-04T08:30:18+09:00",
+  "anchor_date": "2026-12-03",
+  "target_date": "2026-12-04",
   "funds": [
     {
       "id": "emaxis-orukan",
@@ -10,14 +10,18 @@
       "code": "0331418A",
       "category": "全世界株式",
       "color": "#b07cc6",
-      "anchor": 37017,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 37295,
-      "chg": 0.75,
-      "reflected_date": "2026-12-02",
+      "anchor": 37124,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 37225,
+      "chg": 0.27,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          37124
+        ],
         [
           "2026-12-02",
           37017
@@ -93,10 +97,6 @@
         [
           "2026-11-05",
           37729
-        ],
-        [
-          "2026-11-04",
-          37260
         ]
       ]
     },
@@ -107,14 +107,18 @@
       "code": "9I311179",
       "category": "全世界株式",
       "color": "#d1608f",
-      "anchor": 35211,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 35483,
-      "chg": 0.77,
-      "reflected_date": "2026-12-02",
+      "anchor": 35282,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 35379,
+      "chg": 0.27,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          35282
+        ],
         [
           "2026-12-02",
           35211
@@ -190,10 +194,6 @@
         [
           "2026-11-05",
           35896
-        ],
-        [
-          "2026-11-04",
-          35378
         ]
       ]
     },
@@ -204,14 +204,18 @@
       "code": "8931217C",
       "category": "全世界株式",
       "color": "#5c7cfa",
-      "anchor": 34467,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 34733,
-      "chg": 0.77,
-      "reflected_date": "2026-12-02",
+      "anchor": 34549,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 34644,
+      "chg": 0.27,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          34549
+        ],
         [
           "2026-12-02",
           34467
@@ -287,10 +291,6 @@
         [
           "2026-11-05",
           35150
-        ],
-        [
-          "2026-11-04",
-          34627
         ]
       ]
     },
@@ -301,14 +301,18 @@
       "code": "03311187",
       "category": "米国株式",
       "color": "#e56b4e",
-      "anchor": 43916,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 44185,
-      "chg": 0.61,
-      "reflected_date": "2026-12-02",
+      "anchor": 43929,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 44008,
+      "chg": 0.18,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          43929
+        ],
         [
           "2026-12-02",
           43916
@@ -384,10 +388,6 @@
         [
           "2026-11-05",
           44827
-        ],
-        [
-          "2026-11-04",
-          44234
         ]
       ]
     },
@@ -398,14 +398,18 @@
       "code": "89311199",
       "category": "米国株式",
       "color": "#3b82c4",
-      "anchor": 40148,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 40394,
-      "chg": 0.61,
-      "reflected_date": "2026-12-02",
+      "anchor": 40161,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 40233,
+      "chg": 0.18,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          40161
+        ],
         [
           "2026-12-02",
           40148
@@ -481,10 +485,6 @@
         [
           "2026-11-05",
           40976
-        ],
-        [
-          "2026-11-04",
-          40421
         ]
       ]
     },
@@ -495,14 +495,18 @@
       "code": "9I312179",
       "category": "米国株式",
       "color": "#a1887f",
-      "anchor": 44346,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 44641,
-      "chg": 0.66,
-      "reflected_date": "2026-12-02",
+      "anchor": 44382,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 44474,
+      "chg": 0.21,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          44382
+        ],
         [
           "2026-12-02",
           44346
@@ -578,10 +582,6 @@
         [
           "2026-11-05",
           45130
-        ],
-        [
-          "2026-11-04",
-          44553
         ]
       ]
     },
@@ -592,14 +592,18 @@
       "code": "03319172",
       "category": "先進国株式",
       "color": "#4db6ac",
-      "anchor": 44491,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 44923,
-      "chg": 0.97,
-      "reflected_date": "2026-12-02",
+      "anchor": 44608,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 44676,
+      "chg": 0.15,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          44608
+        ],
         [
           "2026-12-02",
           44491
@@ -675,10 +679,6 @@
         [
           "2026-11-05",
           45478
-        ],
-        [
-          "2026-11-04",
-          44859
         ]
       ]
     },
@@ -689,14 +689,18 @@
       "code": "04317188",
       "category": "NASDAQ100",
       "color": "#e8a13a",
-      "anchor": 52755,
-      "anchor_date": "2026-12-02",
-      "target_date": "2026-12-03",
-      "forecast": 52791,
-      "chg": 0.07,
-      "reflected_date": "2026-12-02",
+      "anchor": 52491,
+      "anchor_date": "2026-12-03",
+      "target_date": "2026-12-04",
+      "forecast": 53016,
+      "chg": 1.0,
+      "reflected_date": "2026-12-03",
       "pending_date": null,
       "history": [
+        [
+          "2026-12-03",
+          52491
+        ],
         [
           "2026-12-02",
           52755
@@ -772,13 +776,9 @@
         [
           "2026-11-05",
           53620
-        ],
-        [
-          "2026-11-04",
-          53260
         ]
       ]
     }
   ],
-  "hash": 2635652305
+  "hash": 1698754133
 }
