@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:43:06+09:00",
+  "generated_at": "2026-12-06T07:33:19+09:00",
   "anchor_date": "2026-12-04",
   "target_date": "2026-12-07",
   "funds": [
@@ -13,8 +13,8 @@
       "anchor": 37156,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 36708,
-      "chg": -1.21,
+      "forecast": 36760,
+      "chg": -1.07,
       "reflected_date": "2026-12-04",
       "pending_date": null,
       "history": [
@@ -110,8 +110,8 @@
       "anchor": 35347,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 34949,
-      "chg": -1.13,
+      "forecast": 34999,
+      "chg": -0.99,
       "reflected_date": "2026-12-04",
       "pending_date": null,
       "history": [
@@ -207,8 +207,8 @@
       "anchor": 34623,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 34233,
-      "chg": -1.13,
+      "forecast": 34282,
+      "chg": -0.99,
       "reflected_date": "2026-12-04",
       "pending_date": null,
       "history": [
@@ -304,8 +304,8 @@
       "anchor": 43969,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 43364,
-      "chg": -1.38,
+      "forecast": 43426,
+      "chg": -1.24,
       "reflected_date": "2026-12-04",
       "pending_date": null,
       "history": [
@@ -401,8 +401,8 @@
       "anchor": 40187,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 39634,
-      "chg": -1.38,
+      "forecast": 39690,
+      "chg": -1.24,
       "reflected_date": "2026-12-04",
       "pending_date": null,
       "history": [
@@ -498,8 +498,8 @@
       "anchor": 44434,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 43864,
-      "chg": -1.28,
+      "forecast": 43926,
+      "chg": -1.14,
       "reflected_date": "2026-12-04",
       "pending_date": null,
       "history": [
@@ -595,10 +595,10 @@
       "anchor": 44650,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 44650,
-      "chg": 0.0,
-      "reflected_date": "2026-12-03",
-      "pending_date": "2026-12-04",
+      "forecast": 44262,
+      "chg": -0.87,
+      "reflected_date": "2026-12-04",
+      "pending_date": null,
       "history": [
         [
           "2026-12-04",
@@ -692,8 +692,8 @@
       "anchor": 52971,
       "anchor_date": "2026-12-04",
       "target_date": "2026-12-07",
-      "forecast": 51639,
-      "chg": -2.51,
+      "forecast": 51713,
+      "chg": -2.38,
       "reflected_date": "2026-12-04",
       "pending_date": null,
       "history": [
@@ -780,5 +780,5 @@
       ]
     }
   ],
-  "hash": 2333848856
+  "hash": 2973376405
 }
