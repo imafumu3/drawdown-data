@@ -19,17 +19,29 @@ jobs:
       - name: Fetch drawdown data (data.json)
         run: python3 scripts/fetch_data.py data.json
 
-      - name: Fetch funds data (funds.json)
-        run: python3 scripts/fetch_funds.py funds.json
-
-      - name: Commit and push if changed
+      - name: Commit data.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json funds.json
+          git add data.json
           if git diff --cached --quiet; then
             echo "No changes; nothing to commit."
           else
-            git commit -m "データ更新（自動）"
+            git commit -m "データ更新（自動）: data.json"
+            git push
+          fi
+
+      - name: Fetch funds data (funds.json)
+        run: python3 scripts/fetch_funds.py funds.json
+
+      - name: Commit funds.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add funds.json
+          if git diff --cached --quiet; then
+            echo "No changes; nothing to commit."
+          else
+            git commit -m "データ更新（自動）: funds.json"
             git push
           fi
