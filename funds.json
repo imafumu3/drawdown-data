@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:17:52+09:00",
+  "generated_at": "2027-01-02T11:18:56+09:00",
   "anchor_date": "2026-12-30",
   "target_date": "2027-01-04",
   "funds": [
@@ -13,10 +13,10 @@
       "anchor": 37329,
       "anchor_date": "2026-12-30",
       "target_date": "2027-01-04",
-      "forecast": 37112,
-      "chg": -0.58,
-      "reflected_date": "2026-12-30",
-      "pending_date": "2026-12-31",
+      "forecast": 36752,
+      "chg": -1.55,
+      "reflected_date": "2026-12-31",
+      "pending_date": "2027-01-01",
       "history": [
         [
           "2026-12-30",
@@ -110,10 +110,10 @@
       "anchor": 35383,
       "anchor_date": "2026-12-30",
       "target_date": "2027-01-04",
-      "forecast": 35161,
-      "chg": -0.63,
-      "reflected_date": "2026-12-30",
-      "pending_date": "2026-12-31",
+      "forecast": 34906,
+      "chg": -1.35,
+      "reflected_date": "2026-12-31",
+      "pending_date": "2027-01-01",
       "history": [
         [
           "2026-12-30",
@@ -207,10 +207,10 @@
       "anchor": 34641,
       "anchor_date": "2026-12-30",
       "target_date": "2027-01-04",
-      "forecast": 34424,
-      "chg": -0.63,
-      "reflected_date": "2026-12-30",
-      "pending_date": "2026-12-31",
+      "forecast": 34174,
+      "chg": -1.35,
+      "reflected_date": "2026-12-31",
+      "pending_date": "2027-01-01",
       "history": [
         [
           "2026-12-30",
@@ -498,10 +498,10 @@
       "anchor": 44820,
       "anchor_date": "2026-12-30",
       "target_date": "2027-01-04",
-      "forecast": 44461,
-      "chg": -0.8,
-      "reflected_date": "2026-12-30",
-      "pending_date": "2026-12-31",
+      "forecast": 43991,
+      "chg": -1.85,
+      "reflected_date": "2026-12-31",
+      "pending_date": "2027-01-01",
       "history": [
         [
           "2026-12-30",
@@ -595,10 +595,10 @@
       "anchor": 45053,
       "anchor_date": "2026-12-30",
       "target_date": "2027-01-04",
-      "forecast": 44871,
-      "chg": -0.4,
-      "reflected_date": "2026-12-30",
-      "pending_date": "2026-12-31",
+      "forecast": 44372,
+      "chg": -1.51,
+      "reflected_date": "2026-12-31",
+      "pending_date": "2027-01-01",
       "history": [
         [
           "2026-12-30",
@@ -780,5 +780,5 @@
       ]
     }
   ],
-  "hash": 175614193
+  "hash": 3015244599
 }
